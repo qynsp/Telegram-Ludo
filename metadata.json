@@ -1,0 +1,6 @@
+{
+  "name": "EthioLudo Arena",
+  "description": "Multiplayer Telegram Mini App for classic Ludo with server-authoritative gameplay, wallet ledger, matchmaking, private rooms, and admin operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
